@@ -1,0 +1,11 @@
+{
+  "buildCommand": "cd headway-website && npm install && npm run build",
+  "outputDirectory": "headway-website/dist",
+  "framework": "vite",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

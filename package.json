@@ -1,0 +1,10 @@
+{
+  "name": "headway-institute-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix headway-website run dev",
+    "build": "npm --prefix headway-website run build",
+    "preview": "npm --prefix headway-website run preview"
+  }
+}
